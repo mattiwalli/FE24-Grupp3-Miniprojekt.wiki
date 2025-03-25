@@ -9,7 +9,6 @@ This wiki serves as the central hub for documentation related to the FE24 Group 
 
 ## Project Links
 * [GitHub Repository](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt)
-* [Issues](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/issues)
 * [Pull Requests](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/pulls)
 
 Contributors
