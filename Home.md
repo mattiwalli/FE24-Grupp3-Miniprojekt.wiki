@@ -6,9 +6,6 @@ This wiki serves as the central hub for documentation related to the FE24 Group 
 2. [Contributions](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/wiki/_new#contributions)
 3. [Design Choices](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/wiki/_new#design-choices)
 4. [Folder Structure](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/wiki/_new#folder-structure)
-5. [Features](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/wiki/_new#features)
-6. [APIs Used](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/wiki/_new#apis-used)
-7. [JavaScript Documentation](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/wiki/_new#javascript-documentation)
 
 ## Project Links
 * [GitHub Repository](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt)
