@@ -2,7 +2,7 @@
 This wiki serves as the central hub for documentation related to the FE24 Group Miniproject. Each team member is responsible for documenting their respective areas, ensuring the project is well-documented and easy to understand.
 
 ## Table of Contents
-1. [Project Overview](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/wiki/_new#project-overview)
+1. [Project Overview](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/wiki/Project-Overview)
 2. [Contributions](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/wiki/_new#contributions)
 3. [Design Choices](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/wiki/_new#design-choices)
 4. [Folder Structure](https://github.com/mattiwalli/FE24-Grupp3-Miniprojekt/wiki/_new#folder-structure)
